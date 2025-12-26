@@ -1,0 +1,24 @@
+<!-- Temporary SVG logo - Replace with your logo.png -->
+<svg width="250" height="60" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 60">
+  <!-- Background -->
+  <rect width="250" height="60" fill="transparent"/>
+  
+  <!-- Plant icon -->
+  <circle cx="25" cy="30" r="18" fill="#2d6a4f" opacity="0.2"/>
+  <path d="M25 15 L25 45 M25 20 Q15 25 15 35 M25 20 Q35 25 35 35" 
+        stroke="#2d6a4f" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  <circle cx="25" cy="17" r="3" fill="#95b788"/>
+  
+  <!-- Text - Shree Durvankur Greens -->
+  <text x="50" y="28" font-family="Georgia, serif" font-size="18" fill="#2d6a4f" font-weight="600">
+    Shree Durvankur
+  </text>
+  <text x="50" y="45" font-family="Georgia, serif" font-size="14" fill="#52b788" font-weight="500">
+    Greens
+  </text>
+  
+  <!-- Hindi text placeholder -->
+  <text x="215" y="32" font-family="serif" font-size="11" fill="#a67c52" opacity="0.8">
+    प्लान्ट्स
+  </text>
+</svg>
